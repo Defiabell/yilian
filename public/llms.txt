@@ -3,7 +3,7 @@
 > 「一练」是一份每周四练的上下肢分化训练计划，做成了手机上看的网页：上肢 A（推）、下肢 A（蹲）、上肢 B（拉）、下肢 B（后链），每个动作有起始／结束两帧示意图、组数次数、要点和详细做法，可以勾选完成，底部有组间休息计时器。没有账号、没有后端，记录只存在本机浏览器里，可加到 iPhone 主屏幕作 PWA 使用。
 
 作者：Jinkun Sun（Defiabell）· https://defiabell.com/ · https://github.com/Defiabell
-站点：https://yilian.defiabell.com/
+站点：https://workout.defiabell.com/
 语言：中文
 
 ## 怎么用
@@ -17,6 +17,6 @@
 
 ## 链接
 
-- [一练 · 四练上下肢计划](https://yilian.defiabell.com/): 计划本身（单页应用，四天＋说明）
+- [一练 · 四练上下肢计划](https://workout.defiabell.com/): 计划本身（单页应用，四天＋说明）
 - [源码](https://github.com/Defiabell/yilian): GitHub，MIT；改 `public/index.html` 里的 `EX`／`DAYS` 即可换动作或组次
 - [free-exercise-db](https://github.com/yuhonas/free-exercise-db): 动作照片来源（公有领域）

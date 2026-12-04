@@ -2,7 +2,7 @@
 
 每周四练的上下肢分化训练计划，做成一个手机上看的网页。没有账号，没有后端，一个 HTML 文件加 44 张动作图。
 
-线上：https://yilian.defiabell.com
+线上：https://workout.defiabell.com
 
 <p>
   <img src="docs/screenshots/01-day.jpg" width="31%" alt="训练日：每个动作一张卡片，右边是组数和次数">

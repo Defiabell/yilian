@@ -7,7 +7,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const HOST = 'https://yilian.defiabell.com';
+const HOST = 'https://workout.defiabell.com';
 const PAGES = [
   { path: '/', src: 'public/index.html' },
 ];

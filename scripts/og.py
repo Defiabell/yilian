@@ -23,7 +23,7 @@ MARGIN = 84
 CJK = "/System/Library/Fonts/Hiragino Sans GB.ttc"  # index 0 = W3, 2 = W6
 TITLE = "一练·四练上下肢计划"  # full-width dot already carries its own spacing
 DESC = "每周四练的上下肢分化训练计划：动作示意图、组数次数、要点、勾选和组间计时。"
-DOMAIN = "yilian.defiabell.com"
+DOMAIN = "workout.defiabell.com"
 
 
 def latin_font(size: int) -> ImageFont.FreeTypeFont:
